@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="no">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vedhogger</title>
+  <meta name="description" content="Personlig nettside.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topp">
+    <a class="logo" href="./">Vedhogger</a>
+    <nav>
+      <a href="#om">Om</a>
+      <a href="#prosjekter">Prosjekter</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="helt">
+      <h1>Hei, og velkommen.</h1>
+      <p class="ingress">Dette er første versjon av nettsiden min. Den ligger på GitHub Pages og er oppe døgnet rundt, uansett om laptopen min er av eller på.</p>
+    </section>
+
+    <section id="om">
+      <h2>Om</h2>
+      <p>Her kommer en kort tekst om meg og hva siden handler om.</p>
+    </section>
+
+    <section id="prosjekter">
+      <h2>Prosjekter</h2>
+      <ul class="kort">
+        <li>
+          <h3>Prosjekt én</h3>
+          <p>Kort beskrivelse av prosjektet.</p>
+        </li>
+        <li>
+          <h3>Prosjekt to</h3>
+          <p>Kort beskrivelse av prosjektet.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="kontakt">
+      <h2>Kontakt</h2>
+      <p>Finn meg på <a href="https://github.com/vedhogger-dev">GitHub</a>.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="aar">2026</span> Vedhogger</p>
+  </footer>
+  <script>document.getElementById('aar').textContent = new Date().getFullYear();</script>
+</body>
+</html>
